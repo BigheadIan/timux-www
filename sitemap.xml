@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.timux.site/about/" />
   </url>
   <url>
+    <loc>https://www.timux.site/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.timux.site/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.timux.site/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.timux.site/privacy/" />
+  </url>
+  <url>
+    <loc>https://www.timux.site/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.timux.site/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.timux.site/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.timux.site/privacy/" />
+  </url>
+  <url>
     <loc>https://www.timux.site/method/</loc>
   </url>
   <url>

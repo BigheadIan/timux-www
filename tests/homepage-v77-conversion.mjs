@@ -18,7 +18,7 @@ for(const [engine,type,width,height,lang] of [[chromium,'chromium',390,844,''],[
  await page.waitForFunction(()=>document.documentElement.classList.contains('full-scripts-ready'));
  await page.waitForFunction(()=>document.querySelector('.case-switcher-panel.is-active img').naturalWidth>1);
  const initial=await page.evaluate(()=>({marker:document.querySelector('meta[name="timux-build"]').content,overflow:document.documentElement.scrollWidth-innerWidth,hero:[...document.querySelectorAll('.case-switcher-panel.is-active img')].map(i=>({nw:i.naturalWidth,nh:i.naturalHeight,w:i.getBoundingClientRect().width,h:i.getBoundingClientRect().height,fit:getComputedStyle(i).objectFit})),order:[...document.querySelectorAll('main section[id]')].map(e=>e.id)}));
- assert.equal(initial.overflow,0);assert.match(initial.marker,/v77/);assert(initial.order.indexOf('outcomes')<initial.order.indexOf('solutions'));
+ assert.equal(initial.overflow,0);assert.match(initial.marker,/v78/);assert(initial.order.indexOf('outcomes')<initial.order.indexOf('solutions'));
  const im=initial.hero[0];if(width<821)assert(Math.abs(im.w/im.h-im.nw/im.nh)<.02);else assert.equal(im.fit,'contain');
  const label=`${type}-${width}-${lang?'en':'zh'}`;
  await page.screenshot({path:`${out}/${label}-hero.png`});

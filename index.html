@@ -64,7 +64,7 @@
   <meta name="color-scheme" content="dark light">
   <meta name="robots" content="index,follow">
   <meta name="author" content="時光智造 Timux">
-  <meta name="timux-build" content="homepage-v77-workflow-conversion-20261105">
+  <meta name="timux-build" content="homepage-v78-privacy-ai-summary-20261112">
   <title>時光智造 Timux｜企業 AI 導入顧問與落地團隊</title>
   <meta name="description" content="讓 AI 進入客服、企業知識、現場營運與跨系統流程。時光智造從需求盤點、試點驗證到受控上線，協助企業把 AI 變成真正完成工作的能力。">
   <meta name="keywords" content="企業AI導入,AI顧問,AI Agent,AI智能體,AI客服,企業知識庫,流程自動化,系統整合,時光智造,Timux">
@@ -243,7 +243,7 @@ html.home-refresh #solutions .solution-workflow li::before{position:static;inset
 </style>
   <script>
     (() => {
-      const sources = ["/assets/site-home-v77.js?v=20261105-v77","/assets/site-story.js?v=20261023-v71","/assets/site-case-journey.js?v=20261015-v62","/assets/site-orbit.js?v=20261015-v62","/assets/site-mega-nav.js?v=20261023-v72","/assets/site-mobile-parity.js?v=20261105-v77","/assets/site-case-switcher.js?v=20261023-v72","/assets/site-back-to-top.js?v=20261009-v37","/assets/site-lead-form.js?v=20261101-v2","/assets/site-conversion.js?v=20261101-v1","/assets/site-about-ab.js?v=20261015-ab1"];
+      const sources = ["/assets/site-home-v77.js?v=20261105-v77","/assets/site-story.js?v=20261023-v71","/assets/site-case-journey.js?v=20261015-v62","/assets/site-orbit.js?v=20261015-v62","/assets/site-mega-nav.js?v=20261023-v72","/assets/site-mobile-parity.js?v=20261105-v77","/assets/site-case-switcher.js?v=20261023-v72","/assets/site-back-to-top.js?v=20261009-v37","/assets/site-lead-form.js?v=20261112-v3","/assets/site-conversion.js?v=20261101-v1","/assets/site-about-ab.js?v=20261015-ab1"];
       let started = false;
       const loadScripts = () => {
         let settled = 0;
@@ -639,6 +639,7 @@ html.home-refresh #solutions .solution-workflow li::before{position:static;inset
       const starterQuestions = document.querySelector("#starterQuestions");
 
       const history = [];
+      window.timuxGetAdvisorHistory = () => history.map(({ role, content }) => ({ role, content }));
       const questionPool = ["我想先體驗 AI 客服", "90 天會如何進行？", "想直接找 Ian 討論"];
       const storageKey = "timux_website_agent_visitor";
       let visitorId;

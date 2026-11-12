@@ -64,7 +64,7 @@
   <meta name="color-scheme" content="dark light">
   <meta name="robots" content="index,follow">
   <meta name="author" content="Timux Technology">
-  <meta name="timux-build" content="homepage-v77-workflow-conversion-20261105">
+  <meta name="timux-build" content="homepage-v78-privacy-ai-summary-20261112">
   <title>Timux Technology | Enterprise AI Adoption & Execution</title>
   <meta name="description" content="Bring AI into customer service, enterprise knowledge, field operations, and cross-system workflows. Timux helps teams discover needs, validate pilots, and adopt AI under clear human oversight.">
   <meta name="keywords" content="enterprise AI adoption,AI consulting,AI agents,AI customer service,enterprise knowledge,workflow automation,system integration,Timux">
@@ -243,7 +243,7 @@ html.home-refresh #solutions .solution-workflow li::before{position:static;inset
 </style>
   <script>
     (() => {
-      const sources = ["/assets/site-home-v77.js?v=20261105-v77","/assets/site-story.js?v=20261023-v71","/assets/site-case-journey.js?v=20261015-v62","/assets/site-orbit.js?v=20261015-v62","/assets/site-mega-nav.js?v=20261023-v72","/assets/site-mobile-parity.js?v=20261105-v77","/assets/site-case-switcher.js?v=20261023-v72","/assets/site-back-to-top.js?v=20261009-v37","/assets/site-lead-form.js?v=20261101-v2","/assets/site-conversion.js?v=20261101-v1","/assets/site-about-ab.js?v=20261015-ab1"];
+      const sources = ["/assets/site-home-v77.js?v=20261105-v77","/assets/site-story.js?v=20261023-v71","/assets/site-case-journey.js?v=20261015-v62","/assets/site-orbit.js?v=20261015-v62","/assets/site-mega-nav.js?v=20261023-v72","/assets/site-mobile-parity.js?v=20261105-v77","/assets/site-case-switcher.js?v=20261023-v72","/assets/site-back-to-top.js?v=20261009-v37","/assets/site-lead-form.js?v=20261112-v3","/assets/site-conversion.js?v=20261101-v1","/assets/site-about-ab.js?v=20261015-ab1"];
       let started = false;
       const loadScripts = () => {
         let settled = 0;
@@ -639,6 +639,7 @@ html.home-refresh #solutions .solution-workflow li::before{position:static;inset
       const starterQuestions = document.querySelector("#starterQuestions");
 
       const history = [];
+      window.timuxGetAdvisorHistory = () => history.map(({ role, content }) => ({ role, content }));
       const questionPool = ["I want to explore the AI customer-service case", "How does the 90-day approach work?", "I want to speak with Ian directly"];
       const storageKey = "timux_website_agent_visitor";
       let visitorId;

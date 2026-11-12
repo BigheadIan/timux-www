@@ -24,6 +24,18 @@
     "translationGroup": "about"
   },
   {
+    "path": "/privacy/",
+    "file": "privacy/index.html",
+    "language": "zh-Hant",
+    "translationGroup": "privacy"
+  },
+  {
+    "path": "/en/privacy/",
+    "file": "en/privacy/index.html",
+    "language": "en",
+    "translationGroup": "privacy"
+  },
+  {
     "path": "/method/",
     "file": "method/index.html",
     "language": "zh-Hant",

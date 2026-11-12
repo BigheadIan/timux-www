@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import re, subprocess, tempfile
 root = Path.cwd()
-pages = ['index.html','en/index.html','about/index.html','en/about/index.html','method/index.html','demo/index.html','demo/customer-service/index.html']
+pages = ['index.html','en/index.html','about/index.html','en/about/index.html','privacy/index.html','en/privacy/index.html','method/index.html','demo/index.html','demo/customer-service/index.html']
 class Document(HTMLParser):
  def __init__(self):
   super().__init__(); self.refs=[]; self.ids=set(); self.h1=0
@@ -45,7 +45,9 @@ for name,d in documents.items():
  print('PASS HTML, scripts, assets, links:',name)
 PY
 node --check assets/site-home-v77.js
+node --check assets/site-lead-form.js
 node --check tests/homepage-v77-conversion.mjs
+node --check tests/homepage-privacy-summary.mjs
 node --check assets/site-back-to-top.js
 node --check assets/site-conversion.js
 node --check assets/site-story.js
