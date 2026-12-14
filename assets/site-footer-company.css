@@ -1,0 +1,19 @@
+/* Registered Taiwan company identity; retain each page's existing footer palette. */
+footer .footer-company {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 0 6px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #88888840;
+  color: inherit;
+  font-size: 14px;
+  line-height: 1.8;
+}
+footer .footer-company > span { margin: 0; white-space: nowrap; }
+@media (max-width: 600px) {
+  footer .footer-company { flex-direction: column; gap: 2px; }
+  footer .footer-company .footer-company-separator { display: none; }
+}
