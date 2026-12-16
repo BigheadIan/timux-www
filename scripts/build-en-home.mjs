@@ -7,6 +7,9 @@ let html = await readFile(resolve(root, 'index.html'), 'utf8');
 html = html.replaceAll('data-language-link=""', 'data-language-link');
 
 const translations = [
+  ['時光智造 Timux｜讓 AI 進入工作現場', 'Timux | AI in Your Workflow. Work Actually Done.'],
+  ['從 AI 客服、企業知識到現場營運與流程自動化，時光智造協助企業選定需求、驗證成效，讓 AI 在人的監督下完成工作。', 'Bring AI into customer service, enterprise knowledge, field operations and automation. Start with one real workflow, validate results and scale with human oversight.'],
+  ['時光智造 Timux：AI 進入工作現場，真正把事做完。', 'Timux — AI in your workflow. Work actually done.'],
   ["看這個案例如何完成", "See how this workflow works"],
   ["人工接手", "Human handoff"],
   ["討論我的工作流程 ↗", "Discuss my workflow ↗"],
@@ -457,6 +460,7 @@ translations.sort((a, b) => b[0].length - a[0].length);
 for (const [source, target] of translations) html = html.split(source).join(target);
 
 html = html
+  .replaceAll('timux-share-tc-20261216.jpg', 'timux-share-en-20261216.jpg')
   .replace('<html lang="zh-Hant"', '<html lang="en"')
   .replace('homepage-v37-back-to-top-20261009', 'homepage-en-v12-back-to-top-20261009')
   .replace('<link rel="canonical" href="https://www.timux.site/">', '<link rel="canonical" href="https://www.timux.site/en/">')
